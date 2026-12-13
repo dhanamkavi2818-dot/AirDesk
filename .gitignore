@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.vscode/
+.DS_Store
+# Pretrained AI model
+hand_landmarker.task
+
+# Previous GUI backup
+airdesk_gui_backup.py
